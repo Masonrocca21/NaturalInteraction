@@ -1,0 +1,13 @@
+numpy
+matplotlib
+tqdm
+torch
+torchvision
+opencv-python
+transformers
+seaborn
+scipy
+scikit-learn
+pandas
+pillow
+multimatch_gaze
